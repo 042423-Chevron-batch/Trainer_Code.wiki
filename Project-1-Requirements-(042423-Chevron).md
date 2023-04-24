@@ -1,4 +1,4 @@
-# project 0: Store Application
+# project 1: Store Application
 DUE: May 29th, 2023 
 Instructors: Mark Moore, Juniper Song, Jonathan de la Cruz
 
