@@ -2,6 +2,8 @@
 DUE: May 29th, 2023  
 Instructors: Mark Moore, Juniper Song, Jonathan de la Cruz
 
+***
+
 You will be creating a console "Store Application" for a chain store of your choosing (i.e. a chain of grocery stores, a chain of jewelry stores, clothing, skateboards, etc).  
 You will have a console user interface (UI) that allows the user to:   
 1. log in,  
@@ -30,7 +32,7 @@ NOTE:
 * Display all order history of a customer.
 * Input validation.
 * Exception handling.
-* Persistent data (to a DB); This means you cannot hard-code data or save it in the app while it's running.
+* "Persist" data to a DB. This means you cannot hard-code data or save it in the app while it's running.
 * (+5 pts): Order history can be sorted by earliest, latest, cheapest, most expensive.
 * (+5 pts): Get a suggested order for a customer based on his order history.
 * (+5 pts): Display some statistics based on order history.
