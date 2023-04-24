@@ -2,9 +2,22 @@
 DUE: May 29th, 2023  
 Instructors: Mark Moore, Juniper Song, Jonathan de la Cruz
 
-You will be creating a console "Store Application" for a chain store of your choosing (i.e. a chain of grocery stores, a chain of jewelry stores, clothing, skateboards, etc). You will have a console user interface (UI) that allows the user to 1) log in, 2) choose a store from a list of locations, 3) view all the available products of that store, 4) fill a cart with a user-chosen product, 5) choose the number of products, and then 6) check out. 
-The user will be able to view details of only their own past orders and will be able to view a history of orders of any one specific location. 
-You do not need to include an admin access. Assume any user can do/view these things. Upon log-out, the program will not quit but allow another user to log in. On the log-in page there will be the option to quit the program.
+You will be creating a console "Store Application" for a chain store of your choosing (i.e. a chain of grocery stores, a chain of jewelry stores, clothing, skateboards, etc).  
+You will have a console user interface (UI) that allows the user to:  
+1) log in,  
+2) choose a store from a list of locations,  
+3) view all the available products of that store,  
+4) fill a cart with a user-chosen product,  
+5) choose the number of products,    
+6) check out.
+
+NOTE:  
+* The user will be able to view details of only their own past orders.  
+* The user will be able to view a history of ALL orders of any ONE specific location at a time.  
+* You do not need to include an admin access.  
+* Any user can do/view the above.  
+* Upon log-out, the program will not quit but allow another user to log in.  
+* Only on the log-in page there will be the option to quit the program.
 
 You will use SOLID, DRY, and OOP principles. We will be looking for modularization of methods and creation of classes. 
 
