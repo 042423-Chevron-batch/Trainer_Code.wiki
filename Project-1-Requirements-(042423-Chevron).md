@@ -1,5 +1,5 @@
 # project 1: Store Application
-DUE: May 29th, 2023 
+DUE: May 29th, 2023  
 Instructors: Mark Moore, Juniper Song, Jonathan de la Cruz
 
 You will be creating a console "Store Application" for a chain store of your choosing (i.e. a chain of grocery stores, a chain of jewelry stores, clothing, skateboards, etc). You will have a console user interface (UI) that allows the user to 1) log in, 2) choose a store from a list of locations, 3) view all the available products of that store, 4) fill a cart with a user-chosen product, 5) choose the number of products, and then 6) check out. 
