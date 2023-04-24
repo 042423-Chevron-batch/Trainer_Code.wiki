@@ -1,4 +1,4 @@
-# project 1: Store Application
+# Project 1: Store Application
 DUE: May 29th, 2023  
 Instructors: Mark Moore, Juniper Song, Jonathan de la Cruz
 
@@ -18,36 +18,38 @@ NOTE:
 * Any user can do/view the above.  
 * Upon log-out, the program will not quit but allow another user to log in.  
 * Only on the log-in page there will be the option to quit the program.
+* You will use SOLID, DRY, and OOP principles.  
+* We will be looking for logical modularization of methods and classes. 
 
-You will use SOLID, DRY, and OOP principles. We will be looking for modularization of methods and creation of classes. 
+## Functionality
+* Place orders to store locations for customers.
+* Add a new customer.
+* Search customers by name.
+* Display details of an order.
+* Display all order history of a store location.
+* Display all order history of a customer.
+* Input validation.
+* Exception handling.
+* Persistent data (to a DB); This means you cannot hard-code data or save it in the app while it's running.
+* (+5 pts): Order history can be sorted by earliest, latest, cheapest, most expensive.
+* (+5 pts): Get a suggested order for a customer based on his order history.
+* (+5 pts): Display some statistics based on order history.
 
-## functionality
-* place orders to store locations for customers
-* add a new customer
-* search customers by name
-* display details of an order
-* display all order history of a store location
-* display all order history of a customer
-* input validation
-* exception handling
-* persistent data (to a DB); This means you cannot hard code data.(prices, customers, order history, etc.)
-* (+5 pts): order history can be sorted by earliest, latest, cheapest, most expensive)
-* (+5 pts): get a suggested order for a customer based on his order history)
-* (+5 pts): display some statistics based on order history)
+## Design
+* Use ADO.NET for communication with the DB.
+* Use a DB in third normal form.
+* Use the minimum accessibility for classes and their fields and properties.
+* Implement input validation.
+* Define and use interfaces for all classes.
+* Implement the Repository Design Pattern.
 
-## design
-* use ADO.NET for communication with the DB.
-* use a DB in third normal form
-* use the minimum accessibility for classes and their fields and properties
-* implement input validation
-* define and use interfaces for all classes
-* implement the Repository Design Pattern
-
-### core / domain / business logic
-* one library project that contains all business logic
-* one library project that contains domain classes (customer, order, store, product, etc.)
-* separate library project for Db Access (more details below)
-* documentation with `<summary>` XML comments on all public types and members (including: `<params>` and `<return>`)
+### Business Logic
+* The Business Layer consists of two library projects.  
+** One that contains all business code.
+** One that contains Database access (ADO.NET) code.
+* I preferOne library project that contains domain classes (customer, order, store, product, etc.)
+* Separate library project for Db Access (more details below)
+* Documentation with `<summary>` XML comments on all public types and members (including: `<params>` and `<return>`)
 
 #### customer
 * has ID number, first name, last name, etc.
