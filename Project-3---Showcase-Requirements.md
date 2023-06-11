@@ -12,8 +12,8 @@
 ### Front End (FE) Requirements:
 * The FE will allow a user to perform all the actions required by P2.
 * You will construct the FE using components and routing as needed to allow the user to:  
-* * register, login, create an order, check out, and  
-* * view their own orders as well as the past orders of any store. 
+  * register, login, create an order, check out, and  
+  * view their own orders as well as the past orders of any store. 
 * The FE will be deployed through AKS.
 
 ### API Requirements:
