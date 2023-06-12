@@ -1,4 +1,4 @@
-# Project 3 is a whole grop project. 
+# Project 3 is a whole group project. 
 
 ***
 
