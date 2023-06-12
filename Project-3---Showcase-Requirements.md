@@ -24,4 +24,4 @@
 
 ### Back End (BE) Requirements:
 * All application data will be persisted in Azure Databases.
-* It is your choice to keep the data in a single database or deparate the data into more than one database. 
+* It is your choice to keep the data in a single database or separate the data into more than one database. 
