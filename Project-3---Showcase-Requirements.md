@@ -7,7 +7,7 @@
 ## Project Requirements:
 * The project will have a Front End (FE) built with Angular. 
 * The project will have .NET ASP.NET Core API's.
-* The project data will be presisted ton one (or more) Azure Databases.
+* The project data will be presisted to one (or more) Azure Databases.
 
 ### Front End (FE) Requirements:
 * The FE will allow a user to perform all the actions required by P2.
